@@ -117,7 +117,7 @@ Die Wurzelschriftgröße beträgt `16px`. Für einen Button gilt `font-size: 1.2
 Das Formular wird mit dem vorgegebenen Wert abgeschickt.
 
 - [x] a) In der URL steht der Parameter `q=CSS`.
-- [ ] b) Ein Klick auf „Suchbegriff“ fokussiert das zugehörige Eingabefeld.
+- [x] b) Ein Klick auf „Suchbegriff“ fokussiert das zugehörige Eingabefeld.
 - [ ] c) Der Server erhält `begriff=CSS`, weil `id` den Namen des Parameters festlegt.
 - [ ] d) Entfernst du nur `name="q"`, wird der Wert dieses Eingabefelds weiterhin übertragen.
 
@@ -127,8 +127,8 @@ Der Viewport ist `1000px` breit. Ein normaler Block liegt direkt in einem Contai
 
 - [ ] a) Mit `width: 50%` wird der Block `500px` breit.
 - [ ] b) Mit `width: 50vw` wird der Block `300px` breit.
-- [ ] c) Mit `width: 50%` wird der Block `300px` breit.
-- [ ] d) Mit `width: 50vw` wird der Block `500px` breit.
+- [x] c) Mit `width: 50%` wird der Block `300px` breit.
+- [x] d) Mit `width: 50vw` wird der Block `500px` breit.
 
 ### 11. Freitextaufgabe – Eine Kursanmeldung gestalten (15 Punkte)
 
