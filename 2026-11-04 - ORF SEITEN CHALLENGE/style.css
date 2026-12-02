@@ -4,10 +4,12 @@ body {
   padding: 1rem;
   font-family: "Source Sans 3", sans-serif;
   color: #333;
+  font-size: 1.25rem;
 }
 
 img {
   max-width: 100%;
+  height: auto;
 }
 
 /* Navigation */
@@ -74,6 +76,8 @@ figure.zitat {
   padding: 1rem;
   background-color: #edf1f7;
   border-left: 10px solid dodgerblue;
+  border-top-left-radius: 5px;
+  border-bottom-left-radius: 5px;
 }
 
 figure.zitat blockquote {
